@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-color="blue">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Certifications | Mehul Agrawal</title>
+    <meta name="description" content="Verified professional certifications, internship credentials, and technical training earned by Mehul Agrawal.">
+
+    <!-- Prevent Theme Flash -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('portfolio-theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+            const savedColor = localStorage.getItem('portfolio-accent-color') || 'blue';
+            document.documentElement.setAttribute('data-color', savedColor);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Ambient Glowing Orbs & Tech Grid Background -->
+<div class="ambient-glow orb-1" aria-hidden="true"></div>
+<div class="ambient-glow orb-2" aria-hidden="true"></div>
+<div class="ambient-glow orb-3" aria-hidden="true"></div>
+<div class="bg-grid-pattern" aria-hidden="true"></div>
+<div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+
+<header class="header">
+    <div class="container navbar">
+        <a href="../index.html" class="logo">
+            Mehul<span>.</span>
+        </a>
+
+        <div class="nav-actions">
+            <!-- Palette Selector -->
+            <div class="palette-wrapper">
+                <button id="paletteToggle" class="palette-btn" aria-label="Change accent theme color" title="Theme Accent Colors">
+                    <i class="fa-solid fa-palette"></i>
+                </button>
+                <div class="palette-dropdown" id="paletteDropdown">
+                    <span class="palette-title">Accent Palette</span>
+                    <div class="palette-grid">
+                        <button class="palette-color-btn active" data-color="blue" style="background: #2563eb;" title="Electric Blue"></button>
+                        <button class="palette-color-btn" data-color="emerald" style="background: #059669;" title="Cyber Emerald"></button>
+                        <button class="palette-color-btn" data-color="purple" style="background: #7c3aed;" title="Royal Violet"></button>
+                        <button class="palette-color-btn" data-color="amber" style="background: #ea580c;" title="Sunset Amber"></button>
+                        <button class="palette-color-btn" data-color="rose" style="background: #e11d48;" title="Ruby Rose"></button>
+                        <button class="palette-color-btn" data-color="cyan" style="background: #0284c7;" title="Neon Cyan"></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Theme Toggle -->
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle dark/light theme" title="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <a href="../index.html" class="btn btn-outline" style="padding: 9px 18px; font-size: 0.9rem;">
+                <i class="fa-solid fa-arrow-left"></i>
+                <span>Back to Home</span>
+            </a>
+        </div>
+    </div>
+</header>
+
+<main>
+<section class="section" style="padding-top: 130px;">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Verified Credentials</span>
+            <h1>All Certifications &amp; Training</h1>
+            <p>Complete directory of certifications, virtual internship credentials, and intensive technical training.</p>
+        </div>
+
+        <!-- Filter Tabs for Certifications -->
+        <div class="filter-nav reveal">
+            <button class="filter-btn active" data-cert-filter="all">All Credentials (7)</button>
+            <button class="filter-btn" data-cert-filter="cloud-ai">Cloud &amp; GenAI (3)</button>
+            <button class="filter-btn" data-cert-filter="analytics">Data &amp; Internship (2)</button>
+            <button class="filter-btn" data-cert-filter="cs-core">Security &amp; CS Core (2)</button>
+        </div>
+
+        <div class="cert-grid">
+            <!-- 1. Oracle OCI 2025 AI Foundations -->
+            <div class="certificate-card reveal" data-cert-category="cloud-ai">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', 'Oracle University', '../assets/images/certificates/oracle-oci-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link', '103457238OCI25AICFA')">
+                    <img src="../assets/images/certificates/oracle-oci-2025.jpg" alt="Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate Certificate" loading="lazy">
+                    <span class="cert-badge">Oracle Certified</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-cloud"></i> Oracle University</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> May 06, 2026 – May 06, 2028</span>
+                        <span><i class="fa-solid fa-id-badge"></i> ID: 103457238OCI25AICFA</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', 'Oracle University', '../assets/images/certificates/oracle-oci-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link', '103457238OCI25AICFA')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Oracle Data Platform 2025 -->
+            <div class="certificate-card reveal" data-cert-category="cloud-ai">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Oracle Data Platform 2025 Certified Foundations Associate', 'Oracle University', '../assets/images/certificates/oracle-data-platform-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/12S9xI4UlktSmlYwfNSUuf8DUk4E4-TdF/view?usp=drive_link', '103457238OCI25DCFA')">
+                    <img src="../assets/images/certificates/oracle-data-platform-2025.jpg" alt="Oracle Data Platform 2025 Certified Foundations Associate Certificate" loading="lazy">
+                    <span class="cert-badge">Oracle Certified</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Oracle Data Platform 2025 Certified Foundations Associate</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-database"></i> Oracle University</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> May 06, 2026 – May 06, 2028</span>
+                        <span><i class="fa-solid fa-id-badge"></i> ID: 103457238OCI25DCFA</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Oracle Data Platform 2025 Certified Foundations Associate', 'Oracle University', '../assets/images/certificates/oracle-data-platform-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/12S9xI4UlktSmlYwfNSUuf8DUk4E4-TdF/view?usp=drive_link', '103457238OCI25DCFA')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/12S9xI4UlktSmlYwfNSUuf8DUk4E4-TdF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Tata-Forage Data Visualisation -->
+            <div class="certificate-card reveal" data-cert-category="analytics">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Data Visualisation: Empowering Business with Effective Insights', 'Tata • Forage', '../assets/images/certificates/tata-data-visualization.png', 'Completed: August 17, 2025', 'https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link', 'wr2fq9fB6HainWqn8')">
+                    <img src="../assets/images/certificates/tata-data-visualization.png" alt="Tata Forage Data Visualisation Certificate" loading="lazy">
+                    <span class="cert-badge">Business Insights</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Data Visualisation: Empowering Business with Effective Insights</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-chart-pie"></i> Tata &bull; Forage</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Issued: Aug 17, 2025</span>
+                        <span><i class="fa-solid fa-id-badge"></i> Code: wr2fq9fB6HainWqn8</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Data Visualisation: Empowering Business with Effective Insights', 'Tata • Forage', '../assets/images/certificates/tata-data-visualization.png', 'Completed: August 17, 2025', 'https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link', 'wr2fq9fB6HainWqn8')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Infosys Generative AI -->
+            <div class="certificate-card reveal" data-cert-category="cloud-ai">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Build Generative AI Apps and Solutions with No-Code Tools', 'Infosys Springboard', '../assets/images/certificates/infosys-genai-nocode.jpg', 'Completed: Aug 15, 2025 • Issued: Aug 19, 2025', 'https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link')">
+                    <img src="../assets/images/certificates/infosys-genai-nocode.jpg" alt="Infosys Springboard Generative AI Certificate" loading="lazy">
+                    <span class="cert-badge">Generative AI</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Build Generative AI Apps and Solutions with No-Code Tools</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-wand-magic-sparkles"></i> Infosys Springboard</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Issued: Aug 19, 2025</span>
+                        <span><i class="fa-solid fa-robot"></i> GenAI Solutions</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Build Generative AI Apps and Solutions with No-Code Tools', 'Infosys Springboard', '../assets/images/certificates/infosys-genai-nocode.jpg', 'Completed: Aug 15, 2025 • Issued: Aug 19, 2025', 'https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. NPTEL Privacy and Security -->
+            <div class="certificate-card reveal" data-cert-category="cs-core">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Privacy and Security in Online Social Media', 'NPTEL • IIIT Hyderabad & IIT Madras', '../assets/images/certificates/nptel-privacy-security.jpg', 'Jan–Apr 2025 (12 Weeks) • Consolidated Score: 57%', 'https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link', 'NPTEL25CS79S247500245')">
+                    <img src="../assets/images/certificates/nptel-privacy-security.jpg" alt="NPTEL Privacy and Security in Online Social Media Certificate" loading="lazy">
+                    <span class="cert-badge">NPTEL</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Privacy and Security in Online Social Media</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-lock"></i> NPTEL (Swayam)</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Jan – Apr 2025 (12 Weeks)</span>
+                        <span><i class="fa-solid fa-id-badge"></i> Roll: NPTEL25CS79S247500245</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Privacy and Security in Online Social Media', 'NPTEL • IIIT Hyderabad & IIT Madras', '../assets/images/certificates/nptel-privacy-security.jpg', 'Jan–Apr 2025 (12 Weeks) • Consolidated Score: 57%', 'https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link', 'NPTEL25CS79S247500245')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Uptoskills Internship -->
+            <div class="certificate-card reveal" data-cert-category="analytics">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Data Mining & Analytics Internship Completion', 'Uptoskills', '../assets/images/certificates/uptoskills-internship.jpg', '15 May 2026 – 15 Aug 2026 • Issued: 20 Aug 2026', 'https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link', 'US-INT-2026-0F5X838')">
+                    <img src="../assets/images/certificates/uptoskills-internship.jpg" alt="Uptoskills Data Mining and Analytics Internship Certificate" loading="lazy">
+                    <span class="cert-badge">Internship</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Data Mining &amp; Analytics Internship Completion</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-briefcase"></i> Uptoskills</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 15 May 2026 – 15 Aug 2026</span>
+                        <span><i class="fa-solid fa-id-badge"></i> ID: US-INT-2026-0F5X838</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Data Mining & Analytics Internship Completion', 'Uptoskills', '../assets/images/certificates/uptoskills-internship.jpg', '15 May 2026 – 15 Aug 2026 • Issued: 20 Aug 2026', 'https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link', 'US-INT-2026-0F5X838')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. LPU DSA Training -->
+            <div class="certificate-card reveal" data-cert-category="cs-core">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Certificate of Merit — Data Structures and Algorithms', 'Centre for Professional Enhancement, LPU', '../assets/images/certificates/lpu-dsa-training.jpg', '10 Jun 2025 – 20 Jul 2025 • Grade: A • Issued: 13 Aug 2025', 'https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link', '407779')">
+                    <img src="../assets/images/certificates/lpu-dsa-training.jpg" alt="LPU Data Structures and Algorithms Certificate of Merit" loading="lazy">
+                    <span class="cert-badge">Technical Training</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Data Structures &amp; Algorithms Intensive Training</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-building-columns"></i> Lovely Professional University (Grade A)</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 10 Jun 2025 – 20 Jul 2025</span>
+                        <span><i class="fa-solid fa-id-badge"></i> Cert No: 407779</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Certificate of Merit — Data Structures and Algorithms', 'Centre for Professional Enhancement, LPU', '../assets/images/certificates/lpu-dsa-training.jpg', '10 Jun 2025 – 20 Jul 2025 • Grade: A • Issued: 13 Aug 2025', 'https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link', '407779')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Mehul Agrawal. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<button id="scrollTop" class="scroll-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- CERTIFICATE LIGHTBOX MODAL -->
+<div class="modal-backdrop" id="certModal" aria-hidden="true" role="dialog">
+    <div class="modal-container">
+        <div class="modal-header">
+            <div>
+                <h3 class="modal-title" id="modalTitle">Certificate</h3>
+                <p class="modal-subtitle" id="modalIssuer">Issuer</p>
+            </div>
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close certificate viewer"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <img id="modalImg" src="" alt="Certificate preview">
+        </div>
+        <div class="modal-footer">
+            <div class="modal-meta" id="modalMeta">Issued Date / Details</div>
+            <div class="modal-actions">
+                <a id="modalVerifyLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="display:none;">
+                    <i class="fa-solid fa-shield-check"></i>
+                    <span>Verify Online</span>
+                </a>
+                <button class="btn btn-outline btn-sm" id="modalDownloadBtn">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Open High-Res</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="copy-toast" id="copyToast">
+    <i class="fa-solid fa-check-circle"></i>
+    <span id="toastMsg">Notification</span>
+</div>
+
+<script src="../js/animations.js"></script>
+<script src="../js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,249 @@
+/* ==========================================================================
+   MEHUL AGRAWAL - RESPONSIVE STYLESHEET
+   Mobile, Tablet, and Desktop Breakpoint Optimizations
+   ========================================================================== */
+
+/* LARGE TABLETS & SMALL DESKTOPS */
+@media (max-width: 1080px) {
+    .container {
+        width: 92%;
+    }
+
+    .hero-grid {
+        gap: 40px;
+    }
+
+    .image-wrapper {
+        width: 330px;
+        height: 330px;
+    }
+
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .competencies-grid,
+    .achievements-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* TABLETS (Max Width: 950px) */
+@media (max-width: 950px) {
+    .menu-btn {
+        display: grid;
+    }
+
+    .nav-menu {
+        position: fixed;
+        top: 76px;
+        left: -100%;
+        width: 100%;
+        height: calc(100vh - 76px);
+        background: var(--background);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 35px 8%;
+        gap: 22px;
+        transition: left 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        border-top: 1px solid var(--border);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        overflow-y: auto;
+    }
+
+    .nav-menu.open {
+        left: 0;
+    }
+
+    .nav-link {
+        font-size: 1.15rem;
+        width: 100%;
+        padding: 8px 0;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid {
+        text-align: center;
+        gap: 45px;
+    }
+
+    .hero-status-pill {
+        margin-inline: auto;
+    }
+
+    .hero-description {
+        margin-inline: auto;
+    }
+
+    .hero-buttons,
+    .social-links {
+        justify-content: center;
+    }
+
+    .hero-image {
+        order: -1;
+        margin: 0 auto;
+    }
+
+    .image-wrapper {
+        width: 290px;
+        height: 290px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toolkit-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
+
+/* MOBILE DEVICES (Max Width: 680px) */
+@media (max-width: 680px) {
+    .section {
+        padding: 70px 0;
+    }
+
+    .hero {
+        padding-top: 110px;
+        padding-bottom: 50px;
+    }
+
+    .hero h1 {
+        font-size: 2.6rem;
+    }
+
+    .hero-role-title {
+        font-size: 1.25rem;
+    }
+
+    .hero-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .stat-number {
+        font-size: 1.45rem;
+    }
+
+    .skills-grid,
+    .about-cards,
+    .competencies-grid,
+    .achievements-grid,
+    .cert-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .technology-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+    }
+
+    .technology-card {
+        padding: 12px 6px;
+    }
+
+    .technology-card img,
+    .technology-symbol {
+        width: 30px;
+        height: 30px;
+    }
+
+    .experience-item {
+        padding-left: 24px;
+    }
+
+    .experience-header {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .education-card {
+        flex-direction: column;
+        padding: 24px;
+    }
+
+    .education-header-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .modal-container {
+        border-radius: 16px;
+        margin: 10px;
+    }
+
+    .modal-header,
+    .modal-body,
+    .modal-footer {
+        padding: 16px;
+    }
+
+    .modal-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .copy-toast {
+        width: 90%;
+        text-align: center;
+        justify-content: center;
+        font-size: 0.85rem;
+    }
+
+    .orb-1 {
+        width: 320px;
+        height: 320px;
+        filter: blur(80px);
+    }
+
+    .orb-2 {
+        width: 340px;
+        height: 340px;
+        filter: blur(80px);
+    }
+
+    .orb-3 {
+        display: none;
+    }
+
+    .cursor-spotlight {
+        display: none;
+    }
+}
+
+/* VERY SMALL PHONES (Max Width: 400px) */
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+    }
+
+    .technology-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

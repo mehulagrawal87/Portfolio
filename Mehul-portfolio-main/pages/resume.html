@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Mehul Agrawal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: 'Inter', Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.48;
+            padding: 28px 16px;
+        }
+        .toolbar {
+            max-width: 860px;
+            margin: 0 auto 18px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .toolbar-right { display: flex; gap: 10px; flex-wrap: wrap; }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            text-decoration: none;
+            cursor: pointer;
+            border: 1px solid #cbd5e1;
+            background: #ffffff;
+            color: #0f172a;
+        }
+        .btn-primary {
+            background: #2563eb;
+            border-color: #2563eb;
+            color: #ffffff;
+        }
+        .sheet {
+            max-width: 860px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 36px 42px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            border-bottom: 2px solid #1e3a8a;
+            padding-bottom: 12px;
+            margin-bottom: 16px;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        h1 {
+            font-size: 1.9rem;
+            color: #1e3a8a;
+            letter-spacing: -0.3px;
+            margin-bottom: 4px;
+        }
+        .links, .contact { font-size: 0.84rem; color: #334155; }
+        .links a, .contact a { color: #1d4ed8; text-decoration: none; }
+        .contact { text-align: right; }
+        section { margin-bottom: 15px; }
+        h2 {
+            font-size: 0.95rem;
+            color: #1e3a8a;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            border-bottom: 1px solid #cbd5e1;
+            padding-bottom: 3px;
+            margin-bottom: 8px;
+        }
+        ul { padding-left: 18px; }
+        li { font-size: 0.86rem; margin-bottom: 4px; }
+        .item-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            font-size: 0.9rem;
+            font-weight: 700;
+            color: #0f172a;
+            margin-top: 8px;
+            margin-bottom: 4px;
+            gap: 12px;
+        }
+        .item-head span.sub { font-weight: 500; color: #475569; }
+        .item-head span.sub a { color: #1d4ed8; text-decoration: none; }
+        .item-head span.date { font-weight: 600; color: #334155; font-size: 0.84rem; white-space: nowrap; }
+        .plain-desc { font-size: 0.85rem; color: #334155; padding-left: 16px; margin-bottom: 6px; }
+        @media print {
+            body { background: #ffffff; padding: 0; }
+            .toolbar { display: none; }
+            .sheet { box-shadow: none; padding: 14px 20px; border-radius: 0; }
+        }
+    </style>
+</head>
+<body>
+    <div class="toolbar">
+        <a href="../index.html" class="btn"><i class="fa-solid fa-arrow-left"></i> Back to Portfolio</a>
+        <div class="toolbar-right">
+            <a href="../assets/resume/Mehul-Agrawal-Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+            <button onclick="window.print()" class="btn btn-primary"><i class="fa-solid fa-print"></i> Print / Save as PDF</button>
+        </div>
+    </div>
+
+    <article class="sheet">
+        <header>
+            <div>
+                <h1>Mehul Agrawal</h1>
+                <div class="links">
+                    LinkedIn: <a href="https://www.linkedin.com/in/mehul-agrawal87/" target="_blank" rel="noopener noreferrer">https://www.linkedin.com/in/mehul-agrawal87/</a><br>
+                    Github: <a href="https://github.com/mehulagrawal87" target="_blank" rel="noopener noreferrer">https://github.com/mehulagrawal87</a>
+                </div>
+            </div>
+            <div class="contact">
+                <div>Email: <a href="mailto:mehulagrawal0807@gmail.com">mehulagrawal0807@gmail.com</a></div>
+                <div>Mobile: +91-9027081320</div>
+            </div>
+        </header>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li><strong>Languages:</strong> C++, Java, Python, SQL</li>
+                <li><strong>Frameworks:</strong> NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, XGBoost</li>
+                <li><strong>Tools/Platforms:</strong> MySQL, Power BI, Excel, Google Colab, Jupyter Notebook</li>
+                <li><strong>Soft Skills:</strong> Quick Learning, Leadership and Team Collaboration, Time Management</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Internship</h2>
+            <div class="item-head">
+                <div>Data Mining &amp; Analytics Intern <span class="sub">| Uptoskills | <a href="https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Certificate</a></span></div>
+                <span class="date">May 2026 – Aug 2026</span>
+            </div>
+            <ul>
+                <li>Executed end-to-end data analysis and preprocessing workflows on real-world datasets — performed data cleaning, transformation, validation, and exploratory data analysis to generate actionable business insights.</li>
+                <li>Analyzed business data and developed interactive Power BI dashboards using Python, SQL, and Excel, enabling data-driven decision-making for key stakeholders.</li>
+                <li>Developed Telco Customer Churn Prediction as an end-to-end analytics project, integrating SQL-driven analysis, Python-based EDA, machine learning modelling, and Power BI reporting with Streamlit deployment.</li>
+                <li>Applied statistical analysis and data visualization techniques to identify trends and communicate findings across cross-functional teams.</li>
+                <li><strong>Tech Stack:</strong> Python, SQL, Power BI, Excel, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Streamlit.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            <div class="item-head">
+                <div>End-to-End Telco Customer Churn Analysis &amp; Prediction <span class="sub">| Python, SQL, Power BI, ML, Streamlit | <a href="https://github.com/mehulagrawal87/Telco-Customer-Churn-Analysis" target="_blank" rel="noopener noreferrer">Github</a></span></div>
+                <span class="date">Aug 2026</span>
+            </div>
+            <ul>
+                <li>Engineered an end-to-end churn analytics pipeline for 17,043 customers, integrating Python data preprocessing and EDA, SQL business analysis, and Power BI reporting to identify actionable churn patterns.</li>
+                <li>Developed and evaluated a Random Forest classifier achieving 82.2% ROC-AUC, applying feature importance analysis to identify key churn drivers across tenure, charges, contracts, payments, and service adoption.</li>
+                <li>Designed interactive Power BI dashboards and deployed a Streamlit prediction application, enabling customer-level churn probability scoring and risk segmentation across 3,409 scored customers.</li>
+            </ul>
+
+            <div class="item-head">
+                <div>Laptop Price Predictor <span class="sub">| Python, Machine Learning, Streamlit | <a href="https://github.com/mehulagrawal87/Laptop-Price-Prediction" target="_blank" rel="noopener noreferrer">Github</a></span></div>
+                <span class="date">Jun 2026 – Jul 2026</span>
+            </div>
+            <ul>
+                <li>Performed end-to-end data preprocessing and feature engineering across 12 laptop specifications, handling missing values, outliers, and categorical encoding for model development.</li>
+                <li>Implemented Stacking Regression with 3 base learners—Random Forest, Gradient Boosting, and XGBoost—and Ridge Regression as the final estimator with feature preprocessing.</li>
+                <li>Built and deployed an interactive Streamlit application delivering real-time price estimation, appraisal range, market percentile, and 3 hardware performance indices for user-configured specifications.</li>
+            </ul>
+
+            <div class="item-head">
+                <div>Movie Recommendation System <span class="sub">| Python, Machine Learning, Streamlit | <a href="https://github.com/mehulagrawal87/Movie-Recommendation-System" target="_blank" rel="noopener noreferrer">Github</a></span></div>
+                <span class="date">Jun 2026 – Jul 2026</span>
+            </div>
+            <ul>
+                <li>Developed a content-based Movie Recommendation System on 14,803 movies, applying feature engineering, text preprocessing, vectorization, and cosine similarity to generate Top 5 similar-movie recommendations.</li>
+                <li>Built a Streamlit web application with TMDB API integration, delivering real-time movie search, 5 recommendation results, and dynamic movie posters with cached API responses.</li>
+                <li>Enhanced application reliability and deployment readiness using API exception handling, 3-attempt request retries, 10-second timeouts, and Pickle-based model serialization.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Certificates</h2>
+            <ul>
+                <li><a href="https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Oracle Cloud Infrastructure 2025</a> | Oracle <span style="float:right;">May 2026</span></li>
+                <li><a href="https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Data Visualization: Empowering Business with Effective Insights</a> | Tata-Forage <span style="float:right;">Aug 2025</span></li>
+                <li><a href="https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Build Generative AI Apps and Solutions with No-Code Tools</a> | Infosys <span style="float:right;">Aug 2025</span></li>
+                <li><a href="https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Privacy and Security in Online Social Media</a> | NPTEL <span style="float:right;">Apr 2025</span></li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Achievements</h2>
+            <div class="item-head">
+                <div>Technical Projects</div>
+                <span class="date">Aug 2026</span>
+            </div>
+            <p class="plain-desc">Built and deployed multiple end-to-end projects across Machine Learning, Data Analytics, and Business Intelligence, covering model development, data visualization, and web application deployment.</p>
+
+            <div class="item-head">
+                <div>Coding Platform</div>
+                <span class="date">Jun 2026</span>
+            </div>
+            <p class="plain-desc">Solved 250+ coding problems across LeetCode and GeeksforGeeks, strengthening DSA, and problem-solving skills.</p>
+
+            <div class="item-head">
+                <div>Hackathon Participation</div>
+                <span class="date">Mar 2026</span>
+            </div>
+            <p class="plain-desc">Participated in Hack Verse 2024 by OASIS, showcasing teamwork, problem-solving, and innovative thinking.</p>
+        </section>
+
+        <section style="margin-bottom: 0;">
+            <h2>Education</h2>
+            <div class="item-head">
+                <div>Lovely Professional University <span class="sub">— Bachelor of Technology - Computer Science and Engineering; CGPA: 7.43</span></div>
+                <span class="date">Phagwara, Punjab | Aug 2023 - Present</span>
+            </div>
+            <div class="item-head">
+                <div>Ivey International School <span class="sub">— Intermediate; Percentage: 76%</span></div>
+                <span class="date">Firozabad, Uttar Pradesh | Apr 2021 – Mar 2022</span>
+            </div>
+            <div class="item-head">
+                <div>Ivey International School <span class="sub">— Matriculation; Percentage: 67%</span></div>
+                <span class="date">Firozabad, Uttar Pradesh | Apr 2019 – Mar 2020</span>
+            </div>
+        </section>
+    </article>
+</body>
+</html>

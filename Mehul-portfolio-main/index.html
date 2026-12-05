@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en" data-color="blue">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehul Agrawal | Data Analytics, Machine Learning &amp; QA Automation</title>
+    <meta name="description" content="Portfolio of Mehul Agrawal - B.Tech CSE student specializing in Machine Learning, Data Analytics, Power BI, Streamlit apps, and Playwright E2E Automation.">
+    <meta name="keywords" content="Mehul Agrawal, Data Analyst, Machine Learning, Python, SQL, Power BI, Scikit-learn, XGBoost, Streamlit, Playwright, TypeScript, QA Automation">
+    <meta name="author" content="Mehul Agrawal">
+
+    <!-- Prevent Theme Flash -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem('portfolio-theme');
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-theme');
+            }
+            const savedColor = localStorage.getItem('portfolio-accent-color') || 'blue';
+            document.documentElement.setAttribute('data-color', savedColor);
+        })();
+    </script>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Ambient Glowing Orbs & Tech Grid Background -->
+<div class="ambient-glow orb-1" aria-hidden="true"></div>
+<div class="ambient-glow orb-2" aria-hidden="true"></div>
+<div class="ambient-glow orb-3" aria-hidden="true"></div>
+<div class="bg-grid-pattern" aria-hidden="true"></div>
+<div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+
+<!-- HEADER & NAVIGATION -->
+<header class="header">
+    <div class="container navbar">
+        <a href="#home" class="logo">
+            Mehul<span>.</span>
+        </a>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <!-- Multi-Color Theme Palette Picker -->
+            <div class="palette-wrapper">
+                <button id="paletteToggle" class="palette-btn" aria-label="Change accent theme color" title="Theme Accent Colors">
+                    <i class="fa-solid fa-palette"></i>
+                </button>
+                <div class="palette-dropdown" id="paletteDropdown">
+                    <span class="palette-title">Accent Palette</span>
+                    <div class="palette-grid">
+                        <button class="palette-color-btn active" data-color="blue" style="background: #2563eb;" title="Electric Blue" aria-label="Blue Theme"></button>
+                        <button class="palette-color-btn" data-color="emerald" style="background: #059669;" title="Cyber Emerald" aria-label="Emerald Theme"></button>
+                        <button class="palette-color-btn" data-color="purple" style="background: #7c3aed;" title="Royal Violet" aria-label="Purple Theme"></button>
+                        <button class="palette-color-btn" data-color="amber" style="background: #ea580c;" title="Sunset Amber" aria-label="Amber Theme"></button>
+                        <button class="palette-color-btn" data-color="rose" style="background: #e11d48;" title="Ruby Rose" aria-label="Rose Theme"></button>
+                        <button class="palette-color-btn" data-color="cyan" style="background: #0284c7;" title="Neon Cyan" aria-label="Cyan Theme"></button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Light / Dark Mode Toggle -->
+            <button id="themeToggle" class="theme-btn" aria-label="Toggle dark/light theme" title="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menuToggle" class="menu-btn" aria-label="Open navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+<section class="hero section" id="home">
+    <div class="container hero-grid">
+        <div class="hero-content reveal">
+            <div class="hero-status-pill">
+                <span class="status-indicator"></span>
+                <span>Open to Opportunities &bull; Data Analytics, ML &amp; QA</span>
+            </div>
+
+            <p class="hero-tag">Hello, I'm</p>
+
+            <h1>Mehul <span>Agrawal</span></h1>
+
+            <h2 class="hero-role-title">
+                <span id="roleTypedText">Data Analyst &amp; Machine Learning Developer</span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+                Computer Science &amp; Engineering undergraduate at Lovely Professional University building end-to-end
+                machine learning pipelines, interactive Power BI &amp; Streamlit applications, and reliable Playwright E2E
+                test suites. Skilled in Python, SQL, C++, Java, and TypeScript with 250+ DSA problems solved.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="fa-solid fa-diagram-project"></i>
+                    <span>Featured Projects</span>
+                </a>
+
+                <a href="assets/resume/Mehul-Agrawal-Resume.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span>View Resume</span>
+                </a>
+
+                <button id="copyEmailBtn" class="btn btn-subtle" title="Copy email address">
+                    <i class="fa-regular fa-copy"></i>
+                    <span>Copy Email</span>
+                </button>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/mehulagrawal87" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/mehul-agrawal87/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="mailto:mehulagrawal0807@gmail.com" aria-label="Send Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+            </div>
+
+            <!-- RECRUITER METRIC COUNTER -->
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">10</span>
+                    <span class="stat-label">End-to-End Projects</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">82.2%</span>
+                    <span class="stat-label">Churn ROC-AUC Score</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">250+</span>
+                    <span class="stat-label">LeetCode &amp; GfG Solved</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">20+</span>
+                    <span class="stat-label">Playwright E2E Tests</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-image reveal">
+            <div class="image-wrapper">
+                <img src="assets/images/profile/mehul-profile.jpg" alt="Mehul Agrawal - Data Analytics, ML and QA Automation Profile">
+            </div>
+            <div class="image-badge">
+                <i class="fa-solid fa-code"></i>
+                <span>ML &bull; Analytics &bull; QA</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="section section-alt" id="about">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>About Me</span>
+            <h2>Turning Raw Data &amp; Code Into Reliable Solutions</h2>
+            <p>A closer look at my academic background, internship impact, and technical versatility.</p>
+        </div>
+
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <h3>Data Analyst, ML Builder &amp; Quality-Focused Engineer</h3>
+                <p>
+                    I am a B.Tech Computer Science and Engineering student at Lovely Professional University (CGPA: 7.43)
+                    with hands-on experience in data mining, predictive modeling, business intelligence, and end-to-end
+                    software quality assurance. I enjoy transforming messy real-world datasets into actionable Power BI
+                    dashboards and interactive Streamlit web apps.
+                </p>
+                <p>
+                    During my Data Mining &amp; Analytics internship at Uptoskills, I built end-to-end preprocessing, SQL,
+                    ML, and Power BI workflows—culminating in a Telco Customer Churn Prediction pipeline across 17,043
+                    customers. Beyond analytics, I also architect Playwright E2E test suites in TypeScript and practice
+                    Data Structures &amp; Algorithms across 250+ problems on LeetCode and GeeksforGeeks.
+                </p>
+                <a href="#contact" class="btn btn-primary">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    <span>Let's Connect</span>
+                </a>
+            </div>
+
+            <div class="about-cards reveal">
+                <div class="info-card">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <div>
+                        <span>Education</span>
+                        <strong>B.Tech CSE (2023–Present)</strong>
+                        <small>LPU, Phagwara &bull; CGPA: 7.43</small>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <span>Location</span>
+                        <strong>Punjab &amp; Uttar Pradesh, India</strong>
+                        <small>Open to Remote &amp; Relocation</small>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <div>
+                        <span>Core Focus</span>
+                        <strong>ML, Data Analytics &amp; QA</strong>
+                        <small>Power BI, Streamlit &amp; Playwright</small>
+                    </div>
+                </div>
+
+                <div class="info-card">
+                    <i class="fa-solid fa-code"></i>
+                    <div>
+                        <span>Problem Solving</span>
+                        <strong>250+ DSA Problems</strong>
+                        <small>LeetCode &amp; GeeksforGeeks</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- WHAT I BRING TO YOUR TEAM -->
+        <div class="competencies-container reveal">
+            <h3 class="competencies-title">What I Bring To Your Team</h3>
+            <div class="competencies-grid">
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-gears"></i></div>
+                    <h4>End-to-End ML Pipelines</h4>
+                    <p>Experienced in data cleaning, outlier handling, feature engineering, Stacking &amp; Random Forest modeling, and Streamlit deployment.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h4>Data Analytics &amp; Power BI</h4>
+                    <p>Skilled in SQL querying, Python EDA, KPI cards, slicers, and drill-through Power BI reports for executive decision-making.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-vial-circle-check"></i></div>
+                    <h4>Playwright &amp; QA Automation</h4>
+                    <p>Capable of designing boundary-value manual test cases, semantic Playwright E2E suites with zero hard waits, and defect regression coverage.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h4>Strong DSA &amp; Core CS</h4>
+                    <p>Solid algorithmic foundation across 250+ solved problems in C++, Java, and Python, backed by structured debugging and teamwork.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="section" id="skills">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Technical Skills</span>
+            <h2>Core Competencies &amp; Stack</h2>
+            <p>Languages, frameworks, analytics platforms, and testing tools across my engineering workflow.</p>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <i class="fa-solid fa-code"></i>
+                <h3>Programming Languages</h3>
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>C++</span>
+                    <span>Java</span>
+                    <span>JavaScript</span>
+                    <span>TypeScript</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fa-solid fa-brain"></i>
+                <h3>ML &amp; Data Science</h3>
+                <div class="skill-tags">
+                    <span>Scikit-learn</span>
+                    <span>XGBoost</span>
+                    <span>NumPy</span>
+                    <span>Pandas</span>
+                    <span>Matplotlib</span>
+                    <span>Seaborn</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fa-solid fa-vial-circle-check"></i>
+                <h3>Automation &amp; Testing</h3>
+                <div class="skill-tags">
+                    <span>Playwright</span>
+                    <span>Node.js</span>
+                    <span>E2E Automation</span>
+                    <span>Manual Testing</span>
+                    <span>Test Case Design</span>
+                    <span>Defect Lifecycle</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fa-solid fa-chart-column"></i>
+                <h3>Analytics &amp; BI Tools</h3>
+                <div class="skill-tags">
+                    <span>Power BI</span>
+                    <span>MySQL</span>
+                    <span>Microsoft Excel</span>
+                    <span>EDA</span>
+                    <span>Statistical Analysis</span>
+                    <span>Drill-through Reports</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+                <h3>Platforms &amp; Deployment</h3>
+                <div class="skill-tags">
+                    <span>Streamlit</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Google Colab</span>
+                    <span>Jupyter Notebook</span>
+                    <span>TMDB API</span>
+                </div>
+            </div>
+
+            <div class="skill-card reveal">
+                <i class="fa-solid fa-people-group"></i>
+                <h3>CS Core &amp; Soft Skills</h3>
+                <div class="skill-tags">
+                    <span>Data Structures &amp; Algorithms</span>
+                    <span>Quick Learning</span>
+                    <span>Leadership</span>
+                    <span>Team Collaboration</span>
+                    <span>Time Management</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TOOLKIT ICON GRID -->
+<section class="section toolkit-section" id="toolkit">
+    <div class="container">
+        <div class="toolkit-panel reveal">
+            <div class="toolkit-heading">
+                <div>
+                    <span class="toolkit-eyebrow">TOOLKIT</span>
+                    <h2>Tools &amp; Technologies</h2>
+                </div>
+                <p>Ecosystem used across data analysis, machine learning modeling, BI reporting, and E2E test automation.</p>
+            </div>
+
+            <div class="technology-grid">
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" loading="lazy"><span>Python</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" loading="lazy"><span>C++</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" loading="lazy"><span>Java</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" loading="lazy"><span>TypeScript</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy"><span>JavaScript</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" loading="lazy"><span>MySQL</span></div>
+                <div class="technology-card"><img src="https://api.iconify.design/logos/microsoft-power-bi.svg" alt="Power BI" loading="lazy"><span>Power BI</span></div>
+                <div class="technology-card"><img src="https://api.iconify.design/vscode-icons/file-type-excel.svg" alt="Excel" loading="lazy"><span>Excel</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" loading="lazy"><span>Pandas</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" alt="NumPy" loading="lazy"><span>NumPy</span></div>
+                <div class="technology-card"><img src="https://cdn.simpleicons.org/scikitlearn" alt="Scikit-learn" loading="lazy"><span>Scikit-learn</span></div>
+                <div class="technology-card"><div class="technology-symbol"><i class="fa-solid fa-bolt"></i></div><span>XGBoost</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" loading="lazy"><span>Matplotlib</span></div>
+                <div class="technology-card"><img src="https://seaborn.pydata.org/_static/logo-mark-lightbg.svg" alt="Seaborn" loading="lazy"><span>Seaborn</span></div>
+                <div class="technology-card"><img src="https://cdn.simpleicons.org/streamlit" alt="Streamlit" loading="lazy"><span>Streamlit</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="Playwright" loading="lazy"><span>Playwright</span></div>
+                <div class="technology-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy"><span>Node.js</span></div>
+                <div class="technology-card"><img src="https://cdn.simpleicons.org/jupyter" alt="Jupyter Notebook" loading="lazy"><span>Jupyter</span></div>
+                <div class="technology-card"><img src="https://cdn.simpleicons.org/googlecolab" alt="Google Colab" loading="lazy"><span>Colab</span></div>
+                <div class="technology-card"><img src="https://cdn.simpleicons.org/git" alt="Git" loading="lazy"><span>Git</span></div>
+                <div class="technology-card"><img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub" loading="lazy"><span>GitHub</span></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROFESSIONAL EXPERIENCE & TRAINING SECTION -->
+<section class="section section-alt" id="experience">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Experience &amp; Training</span>
+            <h2>Internship &amp; Technical Training</h2>
+            <p>Hands-on industry internship and intensive algorithmic training.</p>
+        </div>
+
+        <div class="experience-timeline">
+            <!-- ROLE 1: UPTOSKILLS -->
+            <article class="experience-item reveal">
+                <div class="experience-dot"></div>
+                <div class="experience-header">
+                    <div class="experience-heading">
+                        <h3>Data Mining &amp; Analytics Intern</h3>
+                        <h4>Uptoskills</h4>
+                    </div>
+                    <span class="experience-date">MAY 2026 – AUG 2026</span>
+                </div>
+                <ul class="experience-list">
+                    <li>Executed end-to-end data analysis and preprocessing workflows on real-world datasets—performing data cleaning, transformation, validation, and exploratory data analysis to generate actionable business insights.</li>
+                    <li>Analyzed business data and developed interactive <strong>Power BI dashboards</strong> using Python, SQL, and Excel, enabling data-driven decision-making for key stakeholders.</li>
+                    <li>Built <strong>Telco Customer Churn Prediction</strong> as the capstone internship project, integrating SQL-driven analysis, Python-based EDA, machine learning modeling, and Power BI reporting with Streamlit deployment.</li>
+                    <li>Applied statistical analysis and data visualization techniques to identify trends and communicate findings across cross-functional teams.</li>
+                    <li><strong>Tech Stack:</strong> Python, SQL, Power BI, Excel, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Streamlit.</li>
+                </ul>
+                <div class="exp-actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+                    <button class="btn-verify-exp" onclick="openCertificateModal('Data Mining & Analytics Internship Completion', 'Uptoskills', 'assets/images/certificates/uptoskills-internship.jpg', '15 May 2026 – 15 Aug 2026 • Issued: 20 Aug 2026', 'https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link', 'US-INT-2026-0F5X838')">
+                        <i class="fa-solid fa-award"></i>
+                        <span>View Internship Certificate</span>
+                    </button>
+                    <a href="https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-verify-exp" style="text-decoration:none;">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        <span>Certificate Link</span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- ROLE 2: LPU DSA TRAINING -->
+            <article class="experience-item reveal">
+                <div class="experience-dot"></div>
+                <div class="experience-header">
+                    <div class="experience-heading">
+                        <h3>Data Structures &amp; Algorithms Training</h3>
+                        <h4>Lovely Professional University (LPU)</h4>
+                    </div>
+                    <span class="experience-date">JUN 2025 – JUL 2025</span>
+                </div>
+                <ul class="experience-list">
+                    <li>Completed an intensive Data Structures and Algorithms (DSA) training program at Lovely Professional University, focusing on algorithm design and time/space complexity optimization.</li>
+                    <li>Enhanced analytical and problem-solving skills through consistent practice of coding challenges and structured debugging.</li>
+                    <li>Solved <strong>200+ LeetCode problems</strong> during training (250+ total across LeetCode &amp; GeeksforGeeks), strengthening core proficiency in data structures and algorithms.</li>
+                </ul>
+                <div class="exp-actions" style="display:flex; gap:10px; flex-wrap:wrap;">
+                    <button class="btn-verify-exp" onclick="openCertificateModal('Certificate of Merit — Data Structures and Algorithms', 'Centre for Professional Enhancement, LPU', 'assets/images/certificates/lpu-dsa-training.jpg', '10 Jun 2025 – 20 Jul 2025 • Grade: A • Issued: 13 Aug 2025', 'https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link', '407779')">
+                        <i class="fa-solid fa-award"></i>
+                        <span>View Training Certificate</span>
+                    </button>
+                    <a href="https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-verify-exp" style="text-decoration:none;">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        <span>Certificate Link</span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED PROJECTS SECTION -->
+<section class="section" id="projects">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Portfolio</span>
+            <h2>Featured Projects</h2>
+            <p>10 end-to-end projects across Playwright E2E Automation, Manual QA Testing, Machine Learning, and Power BI Analytics.</p>
+        </div>
+
+        <!-- Project Filter Buttons -->
+        <div class="filter-nav reveal">
+            <button class="filter-btn active" data-project-filter="all">All Projects (10)</button>
+            <button class="filter-btn" data-project-filter="ml">Machine Learning (3)</button>
+            <button class="filter-btn" data-project-filter="analytics">Analytics &amp; BI (6)</button>
+            <button class="filter-btn" data-project-filter="qa">QA &amp; Automation (2)</button>
+        </div>
+
+        <div class="projects-grid">
+            <!-- PROJECT 1: BUGMART PLAYWRIGHT E2E AUTOMATION SUITE -->
+            <article class="project-card reveal" data-project-category="qa">
+                <div class="project-image">
+                    <img src="assets/images/projects/bugmart-automation.jpg" alt="BugMart Playwright E2E Automation Testing Suite Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Sep 2026 &bull; 20 Playwright Tests</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">SDET &bull; Playwright E2E Automation</span>
+                    <h3>BugMart – Automation Testing Suite</h3>
+                    <p>Architected a Playwright (TypeScript) + Node.js E2E suite testing the live BugMart e-commerce app across 9 core scenarios (login, product search/filter, cart CRUD, checkout &amp; negative validation) plus 11 automated defect regression specs in <code>defects.spec.ts</code> using semantic locators, web-first assertions, zero hard waits, and HTML reports.</p>
+                    <div class="tech-stack">
+                        <span>Playwright</span>
+                        <span>TypeScript</span>
+                        <span>Node.js</span>
+                        <span>E2E Automation</span>
+                        <span>Defect Regression</span>
+                        <span>HTML Reports</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/BugMart-AutomationTesting" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View BugMart Automation Testing on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://bugmart-manualtesting.onrender.com" target="_blank" rel="noopener noreferrer" class="project-btn demo-btn" aria-label="Open BugMart Automation Live Demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 2: BUGMART MANUAL TESTING PLAYGROUND -->
+            <article class="project-card reveal" data-project-category="qa">
+                <div class="project-image">
+                    <img src="assets/images/projects/bugmart-qa.jpg" alt="BugMart Manual Testing Playground Live App Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Full-Stack QA &bull; 13 Defects Logged</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Manual QA &bull; Full-Stack Playground</span>
+                    <h3>BugMart – Manual Testing Playground</h3>
+                    <p>Purpose-built React 18 + Vite &amp; Express e-commerce application designed for manual QA practice: RBAC demo personas, promo code rules (<code>SAVE10</code>, <code>FIRST20</code>, <code>FREESHIP</code>), 1-click store reset, and a structured 38+ scenario manual test matrix (<code>BugMart_Test_Cases.csv</code>, <code>BugMart_Defect_Log.csv</code>, and <code>QA_TEST_EXECUTION_REPORT.md</code>).</p>
+                    <div class="tech-stack">
+                        <span>Manual Testing</span>
+                        <span>Test Case Design</span>
+                        <span>Defect Lifecycle</span>
+                        <span>React 18</span>
+                        <span>Express.js</span>
+                        <span>RBAC &amp; Boundary QA</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/BugMart-Manual-Testing" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View BugMart Manual Testing on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://bugmart-manualtesting.onrender.com" target="_blank" rel="noopener noreferrer" class="project-btn demo-btn" aria-label="Open BugMart Manual Testing Live Demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 2: END-TO-END TELCO CUSTOMER CHURN -->
+            <article class="project-card reveal" data-project-category="ml analytics">
+                <div class="project-image">
+                    <img src="assets/images/projects/telco-churn.jpg" alt="Telco Customer Churn Predictor Streamlit App Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Aug 2026 &bull; 82.2% ROC-AUC</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Machine Learning &bull; SQL &amp; Power BI</span>
+                    <h3>End-to-End Telco Customer Churn Analysis &amp; Prediction</h3>
+                    <p>Engineered a full churn analytics pipeline for 17,043 customers combining Python preprocessing/EDA, SQL business analysis, and Power BI dashboards. Trained a Random Forest classifier (82.2% ROC-AUC) with feature importance analysis and deployed a Streamlit app scoring 3,409 customers with risk segmentation.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>SQL</span>
+                        <span>Power BI</span>
+                        <span>Random Forest</span>
+                        <span>Scikit-learn</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/Telco-Customer-Churn-Analysis" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Telco Customer Churn on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://telco-customer-churn-predictor99.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-btn demo-btn" aria-label="Open Telco Customer Churn Live Demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 3: LAPTOP PRICE PREDICTOR -->
+            <article class="project-card reveal" data-project-category="ml">
+                <div class="project-image">
+                    <img src="assets/images/projects/laptop-price.jpg" alt="Laptop Price Predictor AI Price Forecaster Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Jun – Jul 2026 &bull; Stacking ML</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Machine Learning &bull; Stacking Regression</span>
+                    <h3>Laptop Price Predictor</h3>
+                    <p>Built an end-to-end regression pipeline across 12 hardware specifications (CPU, GPU, RAM, storage, display, OS, weight) using Stacking Regression with 3 base learners—Random Forest, Gradient Boosting, and XGBoost—plus Ridge Regression meta-estimator. Deployed via Streamlit with appraisal range, market percentile, and 3 hardware indices.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>XGBoost</span>
+                        <span>Random Forest</span>
+                        <span>Gradient Boosting</span>
+                        <span>Ridge Regression</span>
+                        <span>Streamlit</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/Laptop-Price-Prediction" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Laptop Price Predictor on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://laptop-price-predictor99.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-btn demo-btn" aria-label="Open Laptop Price Predictor Live Demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 4: MOVIE RECOMMENDATION SYSTEM -->
+            <article class="project-card reveal" data-project-category="ml">
+                <div class="project-image">
+                    <img src="assets/images/projects/movie-recommender.jpg" alt="Movie Recommendation System Streamlit App Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Jun – Jul 2026 &bull; 14,803 Movies</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Machine Learning &bull; Recommender System</span>
+                    <h3>Movie Recommendation System</h3>
+                    <p>Developed a content-based recommender across 14,803 movies using text preprocessing, vectorization, and cosine similarity to surface Top 5 similar titles. Built a resilient Streamlit app integrating the TMDB API for dynamic posters with cached responses, 3-attempt retries, 10s timeouts, and Pickle serialization.</p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Scikit-learn</span>
+                        <span>Cosine Similarity</span>
+                        <span>TMDB API</span>
+                        <span>Streamlit</span>
+                        <span>Pickle</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/Movie-Recommendation-System" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Movie Recommendation System on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <a href="https://smart-movie-finder.streamlit.app/" target="_blank" rel="noopener noreferrer" class="project-btn demo-btn" aria-label="Open Movie Recommendation System Live Demo">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 5: ECOMMERCE SALES DASHBOARD -->
+            <article class="project-card reveal" data-project-category="analytics">
+                <div class="project-image">
+                    <img src="assets/images/projects/ecommerce-sales.jpg" alt="Ecommerce Sales Dashboard Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">BI &bull; $2.30M Sales</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Business Intelligence &bull; Sales Analytics</span>
+                    <h3>Ecommerce Sales Dashboard</h3>
+                    <p>Interactive executive sales &amp; profitability dashboard tracking $2,297,200.86 in Sales (+20.62% YoY), $286,397.02 Profit (+14.41% YoY), 37,873 Quantity, 9,994 Orders, and 12.47% Profit Margin across Technology, Furniture, and Office Supplies with US state heatmaps and Year/Region/Segment slicers.</p>
+                    <div class="tech-stack">
+                        <span>Business Intelligence</span>
+                        <span>KPI Cards</span>
+                        <span>YoY Growth</span>
+                        <span>Waterfall Charts</span>
+                        <span>Interactive Slicers</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/ecommerce-sales-analysis" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Ecommerce Sales Dashboard on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <button type="button" class="project-btn demo-btn" onclick="openCertificateModal('Ecommerce Sales Dashboard', 'Business Intelligence • $2.30M Sales', 'assets/images/projects/ecommerce-sales.jpg', 'Sales: $2.30M (+20.62% YoY) • Profit: $286.4K • Orders: 9,994', 'https://github.com/mehulagrawal87/ecommerce-sales-analysis')" aria-label="Open Ecommerce Sales Dashboard Live Demo Preview">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 6: ZOMATO SALES ANALYSIS -->
+            <article class="project-card reveal" data-project-category="analytics">
+                <div class="project-image">
+                    <img src="assets/images/projects/zomato-sales.jpg" alt="Zomato Sales Analysis Power BI Dashboard Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Nov – Dec 2025 &bull; Power BI</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Business Intelligence &bull; Power BI</span>
+                    <h3>Zomato Sales Analysis Dashboard</h3>
+                    <p>Designed a 3-page Power BI dashboard analyzing $221M sale value, 1,482 active users, and 2,998 orders across Delhi, Mumbai, Chennai, Kolkata, Bengaluru, Pune, and Hyderabad with DAX measures, KPI cards, slicers, demographic breakdowns, and veg/non-veg preference insights.</p>
+                    <div class="tech-stack">
+                        <span>Power BI</span>
+                        <span>DAX</span>
+                        <span>Power Query ETL</span>
+                        <span>Drill-through Reports</span>
+                        <span>Customer Analytics</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87/Zomato-Sales-Analysis" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Zomato Sales Analysis on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <button type="button" class="project-btn demo-btn" onclick="openCertificateModal('Zomato Sales Analysis Dashboard', 'Power BI • DAX • 7 Indian Cities', 'assets/images/projects/zomato-sales.jpg', '3-Page Power BI Dashboard • City-wise Revenue, Demographics & Veg/Non-Veg Split', 'https://github.com/mehulagrawal87/Zomato-Sales-Analysis')" aria-label="Open Zomato Sales Dashboard Live Demo Preview">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 7: SUPERSTORE SALES ANALYSIS -->
+            <article class="project-card reveal" data-project-category="analytics">
+                <div class="project-image">
+                    <img src="assets/images/projects/superstore-sales.jpg" alt="Superstore Sales Analysis Power BI Dashboard Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Power BI &bull; 9,800 Records</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Business Intelligence &bull; Power BI</span>
+                    <h3>Superstore Sales Analysis Dashboard</h3>
+                    <p>Multi-page Power BI report over 9,800 transactional records ($2.26M Total Sales, 793 Customers, 1,861 Products, 4,922 Orders) evaluating monthly trends, category revenue (Technology $0.827M), Consumer/Corporate/Home Office segments, regional share (West 31.41%), and top states &amp; products.</p>
+                    <div class="tech-stack">
+                        <span>Power BI</span>
+                        <span>Data Modeling</span>
+                        <span>Regional Maps</span>
+                        <span>Customer Segmentation</span>
+                        <span>KPI Reporting</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87?tab=repositories" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Superstore Sales Analysis on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <button type="button" class="project-btn demo-btn" onclick="openCertificateModal('Superstore Sales Analysis Dashboard', 'Power BI • 9,800 Records', 'assets/images/projects/superstore-sales.jpg', 'Total Sales: $2.26M • Customers: 793 • Products: 1,861 • Orders: 4,922')" aria-label="Open Superstore Sales Dashboard Live Demo Preview">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 8: GLOBAL DISASTER ANALYSIS -->
+            <article class="project-card reveal" data-project-category="analytics">
+                <div class="project-image">
+                    <img src="assets/images/projects/global-disaster.jpg" alt="Global Disaster Analysis Power BI Dashboard Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Power BI &bull; 228 Countries</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Business Intelligence &bull; Global Data</span>
+                    <h3>Global Disaster Analysis Dashboard</h3>
+                    <p>Integrated Power BI report built from merged disaster datasets (1900–2021) across 30.77K records and 228 countries—tracking $4bn total damages, 36M deaths, and 8bn affected population across Executive, Geographic, Human Impact, and Economic Impact views.</p>
+                    <div class="tech-stack">
+                        <span>Power BI</span>
+                        <span>Power Query</span>
+                        <span>Geospatial Maps</span>
+                        <span>Time-Series Analysis</span>
+                        <span>Impact KPIs</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87?tab=repositories" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Global Disaster Analysis on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <button type="button" class="project-btn demo-btn" onclick="openCertificateModal('Global Disaster Analysis Dashboard', 'Power BI • 228 Countries (1900–2021)', 'assets/images/projects/global-disaster.jpg', 'Damages: $4bn • Deaths: 36M • Affected: 8bn • Records: 30.77K')" aria-label="Open Global Disaster Dashboard Live Demo Preview">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PROJECT 9: SYNTHETIC FINANCIAL ANALYSIS -->
+            <article class="project-card reveal" data-project-category="analytics">
+                <div class="project-image">
+                    <img src="assets/images/projects/synthetic-financial.jpg" alt="Synthetic Financial Analysis Power BI Fraud Dashboard Screenshot" loading="lazy">
+                    <span class="project-highlight-badge">Power BI &bull; 6.36M Txns</span>
+                </div>
+                <div class="project-content">
+                    <span class="project-type">Financial Analytics &bull; Fraud Detection</span>
+                    <h3>Synthetic Financial Analysis &amp; Fraud Dashboard</h3>
+                    <p>Power BI analytics solution on the PaySim dataset covering 6.36M transactions ($1.14T total volume, 179.86K average value, 8,213 fraud cases) to evaluate transaction-type distributions and pinpoint fraud concentration across TRANSFER (4,097) and CASH_OUT (4,116) operations.</p>
+                    <div class="tech-stack">
+                        <span>Power BI</span>
+                        <span>Fraud Analytics</span>
+                        <span>PaySim Dataset</span>
+                        <span>Time-Step Trends</span>
+                        <span>Risk Profiling</span>
+                    </div>
+                    <div class="project-actions">
+                        <a href="https://github.com/mehulagrawal87?tab=repositories" target="_blank" rel="noopener noreferrer" class="project-btn github-btn" aria-label="View Synthetic Financial Analysis on GitHub">
+                            <i class="fa-brands fa-github"></i>
+                            <span>GitHub</span>
+                        </a>
+                        <button type="button" class="project-btn demo-btn" onclick="openCertificateModal('Synthetic Financial Analysis & Fraud Dashboard', 'Power BI • PaySim Dataset', 'assets/images/projects/synthetic-financial.jpg', 'Total Volume: 1.14T • Transactions: 6.36M • Fraud Cases: 8,213')" aria-label="Open Synthetic Financial Dashboard Live Demo Preview">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            <span>Live Demo</span>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="center-button reveal">
+            <a href="https://github.com/mehulagrawal87?tab=repositories" target="_blank" rel="noopener noreferrer" class="view-all-btn">
+                <span>Explore Repositories on GitHub</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- CERTIFICATIONS & ACHIEVEMENTS SECTION -->
+<section class="section section-alt" id="certifications">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Credentials &amp; Milestones</span>
+            <h2>Certifications &amp; Achievements</h2>
+            <p>Verified certifications, training credentials, and key problem-solving milestones.</p>
+        </div>
+
+        <!-- Filter Tabs for Certifications -->
+        <div class="filter-nav reveal">
+            <button class="filter-btn active" data-cert-filter="all">All Credentials (7)</button>
+            <button class="filter-btn" data-cert-filter="cloud-ai">Cloud &amp; GenAI (3)</button>
+            <button class="filter-btn" data-cert-filter="analytics">Data &amp; Internship (2)</button>
+            <button class="filter-btn" data-cert-filter="cs-core">Security &amp; CS Core (2)</button>
+        </div>
+
+        <div class="cert-grid">
+            <!-- CERT 1: ORACLE OCI 2025 AI FOUNDATIONS -->
+            <div class="certificate-card reveal" data-cert-category="cloud-ai">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', 'Oracle University', 'assets/images/certificates/oracle-oci-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link', '103457238OCI25AICFA')">
+                    <img src="assets/images/certificates/oracle-oci-2025.jpg" alt="Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate Certificate" loading="lazy">
+                    <span class="cert-badge">Oracle Certified</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-cloud"></i> Oracle University</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> May 06, 2026 – May 06, 2028</span>
+                        <span><i class="fa-solid fa-id-badge"></i> ID: 103457238OCI25AICFA</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate', 'Oracle University', 'assets/images/certificates/oracle-oci-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link', '103457238OCI25AICFA')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1LfPRs_GYXol4JbeZh9mSMroQv2c1WV_b/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERT 2: ORACLE DATA PLATFORM 2025 -->
+            <div class="certificate-card reveal" data-cert-category="cloud-ai">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Oracle Data Platform 2025 Certified Foundations Associate', 'Oracle University', 'assets/images/certificates/oracle-data-platform-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/12S9xI4UlktSmlYwfNSUuf8DUk4E4-TdF/view?usp=drive_link', '103457238OCI25DCFA')">
+                    <img src="assets/images/certificates/oracle-data-platform-2025.jpg" alt="Oracle Data Platform 2025 Certified Foundations Associate Certificate" loading="lazy">
+                    <span class="cert-badge">Oracle Certified</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Oracle Data Platform 2025 Certified Foundations Associate</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-database"></i> Oracle University</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> May 06, 2026 – May 06, 2028</span>
+                        <span><i class="fa-solid fa-id-badge"></i> ID: 103457238OCI25DCFA</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Oracle Data Platform 2025 Certified Foundations Associate', 'Oracle University', 'assets/images/certificates/oracle-data-platform-2025.jpg', 'Issued: May 06, 2026 • Valid until May 06, 2028', 'https://drive.google.com/file/d/12S9xI4UlktSmlYwfNSUuf8DUk4E4-TdF/view?usp=drive_link', '103457238OCI25DCFA')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/12S9xI4UlktSmlYwfNSUuf8DUk4E4-TdF/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERT 3: TATA-FORAGE DATA VISUALISATION -->
+            <div class="certificate-card reveal" data-cert-category="analytics">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Data Visualisation: Empowering Business with Effective Insights', 'Tata • Forage', 'assets/images/certificates/tata-data-visualization.png', 'Completed: August 17, 2025', 'https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link', 'wr2fq9fB6HainWqn8')">
+                    <img src="assets/images/certificates/tata-data-visualization.png" alt="Tata Forage Data Visualisation Certificate" loading="lazy">
+                    <span class="cert-badge">Business Insights</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Data Visualisation: Empowering Business with Effective Insights</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-chart-pie"></i> Tata &bull; Forage</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Issued: Aug 17, 2025</span>
+                        <span><i class="fa-solid fa-id-badge"></i> Code: wr2fq9fB6HainWqn8</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Data Visualisation: Empowering Business with Effective Insights', 'Tata • Forage', 'assets/images/certificates/tata-data-visualization.png', 'Completed: August 17, 2025', 'https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link', 'wr2fq9fB6HainWqn8')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1W-Axwv96iFZnzHR_k35HQ4RkO9n42sAT/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERT 4: INFOSYS GENERATIVE AI -->
+            <div class="certificate-card reveal" data-cert-category="cloud-ai">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Build Generative AI Apps and Solutions with No-Code Tools', 'Infosys Springboard', 'assets/images/certificates/infosys-genai-nocode.jpg', 'Completed: Aug 15, 2025 • Issued: Aug 19, 2025', 'https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link')">
+                    <img src="assets/images/certificates/infosys-genai-nocode.jpg" alt="Infosys Springboard Generative AI Certificate" loading="lazy">
+                    <span class="cert-badge">Generative AI</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Build Generative AI Apps and Solutions with No-Code Tools</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-wand-magic-sparkles"></i> Infosys Springboard</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Issued: Aug 19, 2025</span>
+                        <span><i class="fa-solid fa-robot"></i> GenAI Solutions</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Build Generative AI Apps and Solutions with No-Code Tools', 'Infosys Springboard', 'assets/images/certificates/infosys-genai-nocode.jpg', 'Completed: Aug 15, 2025 • Issued: Aug 19, 2025', 'https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1c4lEeCmLZWScYKYRq_M4G2VCzNxnsuKn/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERT 5: NPTEL PRIVACY AND SECURITY -->
+            <div class="certificate-card reveal" data-cert-category="cs-core">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Privacy and Security in Online Social Media', 'NPTEL • IIIT Hyderabad & IIT Madras', 'assets/images/certificates/nptel-privacy-security.jpg', 'Jan–Apr 2025 (12 Weeks) • Consolidated Score: 57%', 'https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link', 'NPTEL25CS79S247500245')">
+                    <img src="assets/images/certificates/nptel-privacy-security.jpg" alt="NPTEL Privacy and Security in Online Social Media Certificate" loading="lazy">
+                    <span class="cert-badge">NPTEL</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Privacy and Security in Online Social Media</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-lock"></i> NPTEL (Swayam)</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> Jan – Apr 2025 (12 Weeks)</span>
+                        <span><i class="fa-solid fa-id-badge"></i> Roll: NPTEL25CS79S247500245</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Privacy and Security in Online Social Media', 'NPTEL • IIIT Hyderabad & IIT Madras', 'assets/images/certificates/nptel-privacy-security.jpg', 'Jan–Apr 2025 (12 Weeks) • Consolidated Score: 57%', 'https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link', 'NPTEL25CS79S247500245')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1KU5EBLbg94ItAPqb-lORapoAQi7SBTrN/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERT 5: UPTOSKILLS INTERNSHIP -->
+            <div class="certificate-card reveal" data-cert-category="analytics">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Data Mining & Analytics Internship Completion', 'Uptoskills', 'assets/images/certificates/uptoskills-internship.jpg', '15 May 2026 – 15 Aug 2026 • Issued: 20 Aug 2026', 'https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link', 'US-INT-2026-0F5X838')">
+                    <img src="assets/images/certificates/uptoskills-internship.jpg" alt="Uptoskills Data Mining and Analytics Internship Certificate" loading="lazy">
+                    <span class="cert-badge">Internship</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Data Mining &amp; Analytics Internship Completion</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-briefcase"></i> Uptoskills</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 15 May 2026 – 15 Aug 2026</span>
+                        <span><i class="fa-solid fa-id-badge"></i> ID: US-INT-2026-0F5X838</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Data Mining & Analytics Internship Completion', 'Uptoskills', 'assets/images/certificates/uptoskills-internship.jpg', '15 May 2026 – 15 Aug 2026 • Issued: 20 Aug 2026', 'https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link', 'US-INT-2026-0F5X838')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1vE4jK8ZzCq5grHKDKlaLExLbls70h8EO/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CERT 6: LPU DSA TRAINING -->
+            <div class="certificate-card reveal" data-cert-category="cs-core">
+                <div class="cert-thumb-wrapper" onclick="openCertificateModal('Certificate of Merit — Data Structures and Algorithms', 'Centre for Professional Enhancement, LPU', 'assets/images/certificates/lpu-dsa-training.jpg', '10 Jun 2025 – 20 Jul 2025 • Grade: A • Issued: 13 Aug 2025', 'https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link', '407779')">
+                    <img src="assets/images/certificates/lpu-dsa-training.jpg" alt="LPU Data Structures and Algorithms Certificate of Merit" loading="lazy">
+                    <span class="cert-badge">Technical Training</span>
+                    <div class="cert-overlay-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="cert-card-body">
+                    <h3>Data Structures &amp; Algorithms Intensive Training</h3>
+                    <p class="cert-issuer"><i class="fa-solid fa-building-columns"></i> Lovely Professional University (Grade A)</p>
+                    <div class="cert-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 10 Jun 2025 – 20 Jul 2025</span>
+                        <span><i class="fa-solid fa-id-badge"></i> Cert No: 407779</span>
+                    </div>
+                    <div class="cert-actions">
+                        <button class="btn-cert-view" onclick="openCertificateModal('Certificate of Merit — Data Structures and Algorithms', 'Centre for Professional Enhancement, LPU', 'assets/images/certificates/lpu-dsa-training.jpg', '10 Jun 2025 – 20 Jul 2025 • Grade: A • Issued: 13 Aug 2025', 'https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link', '407779')">
+                            <i class="fa-solid fa-expand"></i> View
+                        </button>
+                        <a href="https://drive.google.com/file/d/1qO56r8Fq25qh3qs0w3LV1eBo8WrBnF6z/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-cert-verify">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i> Certificate Link
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ACHIEVEMENTS HIGHLIGHTS -->
+        <div class="competencies-container reveal" style="margin-top: 56px;">
+            <h3 class="competencies-title">Key Achievements</h3>
+            <div class="competencies-grid achievements-grid">
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h4>End-to-End Technical Projects &bull; Aug 2026</h4>
+                    <p>Built and deployed multiple end-to-end applications across Machine Learning, Data Analytics, Business Intelligence, and Playwright QA Automation.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-terminal"></i></div>
+                    <h4>250+ Coding Problems &bull; Jun 2026</h4>
+                    <p>Solved 250+ algorithmic challenges across LeetCode and GeeksforGeeks, strengthening Data Structures, Algorithms, and debugging speed.</p>
+                </div>
+                <div class="comp-card">
+                    <div class="comp-icon"><i class="fa-solid fa-trophy"></i></div>
+                    <h4>Hack Verse 2024 by OASIS &bull; Mar 2026</h4>
+                    <p>Participated in Hack Verse 2024 by OASIS, collaborating under tight timelines to demonstrate innovative problem-solving and teamwork.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ACADEMIC EDUCATION SECTION -->
+<section class="section" id="education">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Education</span>
+            <h2>Academic Foundation</h2>
+            <p>University degree and schooling milestones.</p>
+        </div>
+
+        <div class="education-stack">
+            <div class="education-card reveal">
+                <div class="education-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div class="education-content">
+                    <div class="education-header-row">
+                        <h3>Bachelor of Technology (B.Tech)</h3>
+                        <span class="education-timeline">Aug 2023 – Present</span>
+                    </div>
+                    <p class="education-degree">Computer Science and Engineering &bull; CGPA: 7.43</p>
+                    <span class="education-institution">
+                        <i class="fa-solid fa-building-columns"></i> Lovely Professional University, Phagwara, Punjab, India
+                    </span>
+                    <div class="coursework-tags">
+                        <span>Data Structures &amp; Algorithms</span>
+                        <span>Machine Learning</span>
+                        <span>Database Management (SQL)</span>
+                        <span>Python &amp; C++ / Java</span>
+                        <span>Software Testing &amp; Automation</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="education-card reveal">
+                <div class="education-icon">
+                    <i class="fa-solid fa-school"></i>
+                </div>
+                <div class="education-content">
+                    <div class="education-header-row">
+                        <h3>Intermediate &amp; Matriculation</h3>
+                        <span class="education-timeline">2018 – 2022</span>
+                    </div>
+                    <p class="education-degree">Intermediate (Apr 2020 – Mar 2022) &bull; Matriculation (Apr 2018 – Mar 2020)</p>
+                    <span class="education-institution">
+                        <i class="fa-solid fa-location-dot"></i> Ivey International School, Firozabad, Uttar Pradesh, India
+                    </span>
+                    <div class="coursework-tags">
+                        <span>Science &amp; Mathematics</span>
+                        <span>Computer Fundamentals</span>
+                        <span>Analytical Reasoning</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="section section-alt contact-section" id="contact">
+    <div class="container">
+        <div class="section-heading reveal">
+            <span>Get In Touch</span>
+            <h2>Let's Build Something Impactful</h2>
+            <p>Open to Data Analyst, Machine Learning, and Software/QA Automation opportunities.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-content reveal">
+                <h3>Looking for a versatile CSE grad who builds models, dashboards &amp; reliable tests?</h3>
+                <p>
+                    Whether you have an internship, entry-level role, or an analytics/ML/QA project in mind,
+                    feel free to reach out directly via email, LinkedIn, or the contact form.
+                </p>
+
+                <div class="contact-links">
+                    <a href="mailto:mehulagrawal0807@gmail.com" class="contact-link">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-details">
+                            <span>Direct Email</span>
+                            <strong>mehulagrawal0807@gmail.com</strong>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+
+                    <a href="tel:+919027081320" class="contact-link">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-details">
+                            <span>Phone / WhatsApp</span>
+                            <strong>+91-9027081320</strong>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/mehul-agrawal87/" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <div class="contact-icon"><i class="fa-brands fa-linkedin"></i></div>
+                        <div class="contact-details">
+                            <span>LinkedIn Profile</span>
+                            <strong>linkedin.com/in/mehul-agrawal87</strong>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+
+                    <a href="https://github.com/mehulagrawal87" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <div class="contact-icon"><i class="fa-brands fa-github"></i></div>
+                        <div class="contact-details">
+                            <span>GitHub Code Repos</span>
+                            <strong>github.com/mehulagrawal87</strong>
+                        </div>
+                        <i class="fa-solid fa-arrow-up-right-from-square contact-arrow"></i>
+                    </a>
+                </div>
+            </div>
+
+            <form id="contactForm" name="contact" method="POST" action="/pages/thank-you.html" data-netlify="true" netlify-honeypot="bot-field" class="reveal">
+                <input type="hidden" name="form-name" value="contact">
+                <p hidden><label>Don't fill this out: <input name="bot-field"></label></p>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. Alex Smith" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="alex@company.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Hi Mehul, I reviewed your portfolio and would like to discuss..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    <span>Send Message</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container footer-content">
+        <div>
+            <a href="#home" class="logo">Mehul<span>.</span></a>
+            <p>Data Analytics &bull; Machine Learning &bull; Playwright E2E Automation</p>
+        </div>
+        <div class="footer-social">
+            <a href="https://github.com/mehulagrawal87" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/mehul-agrawal87/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:mehulagrawal0807@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Mehul Agrawal. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<!-- SCROLL TO TOP BUTTON -->
+<button id="scrollTop" class="scroll-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- CERTIFICATE LIGHTBOX MODAL -->
+<div class="modal-backdrop" id="certModal" aria-hidden="true" role="dialog">
+    <div class="modal-container">
+        <div class="modal-header">
+            <div>
+                <h3 class="modal-title" id="modalTitle">Certificate</h3>
+                <p class="modal-subtitle" id="modalIssuer">Issuer</p>
+            </div>
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close certificate viewer"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="modal-body">
+            <img id="modalImg" src="" alt="Certificate preview">
+        </div>
+        <div class="modal-footer">
+            <div class="modal-meta" id="modalMeta">Issued Date / Details</div>
+            <div class="modal-actions">
+                <a id="modalVerifyLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="display:none;">
+                    <i class="fa-solid fa-shield-check"></i>
+                    <span>Verify Online</span>
+                </a>
+                <button class="btn btn-outline btn-sm" id="modalDownloadBtn">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    <span>Open High-Res</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST NOTIFICATION -->
+<div class="copy-toast" id="copyToast">
+    <i class="fa-solid fa-check-circle"></i>
+    <span id="toastMsg">Email copied to clipboard!</span>
+</div>
+
+<script src="js/animations.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
